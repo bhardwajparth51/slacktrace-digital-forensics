@@ -1,7 +1,7 @@
-# Acquisition & Verification Hashes (2026-12-02T16:11:32Z)
+# Acquisition & Verification Hashes (2026-12-02T16:55:25Z)
 sha256sum:
-9db8e886eca81f434df0a9d1f29d5b125e00ff35d99bc952fbac8bc92fea33d4  /tmp/slacktrace_evidence/slacktrace_fat32_original.dd
-9db8e886eca81f434df0a9d1f29d5b125e00ff35d99bc952fbac8bc92fea33d4  /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd
+db566412ce62ad80cb94af4cb46346adcacc04cfba5bc51d5f455067c1b16575  /tmp/slacktrace_evidence/slacktrace_fat32_original.dd
+db566412ce62ad80cb94af4cb46346adcacc04cfba5bc51d5f455067c1b16575  /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd
 md5sum:
-bd2af95ff78b8f3b22c709400997bb67  /tmp/slacktrace_evidence/slacktrace_fat32_original.dd
-bd2af95ff78b8f3b22c709400997bb67  /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd
+9081ead4a747bf65c985f0de5940aee4  /tmp/slacktrace_evidence/slacktrace_fat32_original.dd
+9081ead4a747bf65c985f0de5940aee4  /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd

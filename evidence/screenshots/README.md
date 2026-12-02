@@ -10,8 +10,8 @@ Windows GUI screenshots for FTK Imager and Autopsy require manual capture on a W
 | Fig. 2 | Test filesystem containing sample files | `fls` / Explorer | CLI Verified | Directory listing captured in `evidence/logs/fls.txt` |
 | Fig. 3 | FTK Imager evidence image loaded | FTK Imager (Win) | Requires Manual Action | Load `slacktrace_fat32_working_copy.dd` as Image File |
 | Fig. 4 | FTK Imager file metadata & hex inspection | FTK Imager (Win) | Requires Manual Action | Inspect `REUSED.TXT` properties and Hex Viewer at offset `0x36` |
-| Fig. 5 | Autopsy case creation | Autopsy (Win) | Requires Manual Action | Create case and add `slacktrace_fat32_working_copy.dd` |
-| Fig. 6 | Autopsy filesystem analysis & `-slack` view | Autopsy (Win) | Requires Manual Action | Enable *Show slack files* and inspect `REUSED.TXT-slack` |
+| Fig. 5 | Autopsy slack-file visibility options | Autopsy 4.23.1 (Win) | **Completed** | Saved as `fig5_autopsy_options_slack_visibility.png` & embedded in report |
+| Fig. 6 | Autopsy filesystem analysis & `-slack` recovery | Autopsy 4.23.1 (Win) | **Completed** | Saved as `fig6_autopsy_reused_slack_recovery.png` & embedded in report |
 | Fig. 7 | Sleuth Kit filesystem identification | `fsstat` | CLI Verified | Full output in `evidence/logs/fsstat.txt` |
 | Fig. 8 | Sleuth Kit metadata inspection | `istat` | CLI Verified | Full output in `evidence/logs/istat_all.txt` |
 | Fig. 9 | Slack extraction command and output | `icat -s` | CLI Verified | Commands in `evidence/logs/icat_slack_commands.log` |
