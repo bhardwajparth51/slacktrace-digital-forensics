@@ -1,0 +1,14 @@
+$ icat /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 4 > MARKER.TXT.logical
+$ icat -s /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 4 > MARKER.TXT.with_slack (sliced to MARKER.TXT.slack)
+$ icat /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 5 > SMALL.TXT.logical
+$ icat -s /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 5 > SMALL.TXT.with_slack (sliced to SMALL.TXT.slack)
+$ icat /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 6 > NONMULT.TXT.logical
+$ icat -s /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 6 > NONMULT.TXT.with_slack (sliced to NONMULT.TXT.slack)
+$ icat /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 7 > EXACT.BIN.logical
+$ icat -s /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 7 > EXACT.BIN.with_slack (sliced to EXACT.BIN.slack)
+$ icat /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 8 > BINARY.BIN.logical
+$ icat -s /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 8 > BINARY.BIN.with_slack (sliced to BINARY.BIN.slack)
+$ icat /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 9 > RESIDUAL.TXT.logical
+$ icat -s /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 9 > RESIDUAL.TXT.with_slack (sliced to RESIDUAL.TXT.slack)
+$ icat /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 10 > REUSED.TXT.logical
+$ icat -s /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 10 > REUSED.TXT.with_slack (sliced to REUSED.TXT.slack)

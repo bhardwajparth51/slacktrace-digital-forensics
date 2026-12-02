@@ -1,0 +1,8 @@
+filename,logical_size,cluster_size,allocated_clusters,allocated_size,cluster_slack,allocation_source,actual_extracted_length,length_matches,non_zero_bytes,markers_found_count,classification,artifact_sha256
+MARKER.TXT,70,4096,1,4096,4026,filesystem_metadata,4026,True,0,0,No identifiable residual data,6a26b583c6b1ee0e61c21963ec6c399a3b38952b11f359036f18a3d7f507839a
+SMALL.TXT,72,4096,1,4096,4024,filesystem_metadata,4024,True,0,0,No identifiable residual data,2d0ac3b240b3dfdd5f3e3ca742f28cfe735d97f7729e8844161f655bf6e2b9c0
+NONMULT.TXT,1500,4096,1,4096,2596,filesystem_metadata,2596,True,0,0,No identifiable residual data,f9bac2cbaa8337d727d3262cd8978d2efc8ca2a735e88001cd9bb5c8eab6abda
+EXACT.BIN,4096,4096,1,4096,0,filesystem_metadata,0,True,0,0,No identifiable residual data,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+BINARY.BIN,2500,4096,1,4096,1596,filesystem_metadata,1596,True,0,0,No identifiable residual data,bfd6d535131a45e8a31340082147c4928edd44f2e05fe127081a1900b3cc0edc
+RESIDUAL.TXT,54,4096,1,4096,4042,filesystem_metadata,4042,True,0,0,No identifiable residual data,7e12518705489ed2bbe4630419ece302446d39a438d2e90d9af95276f3fcf6de
+REUSED.TXT,54,4096,1,4096,4042,filesystem_metadata,4042,True,3746,124,Marker recovered,c84928ab7ad51fc7c9dd511b5d624946c8da4cfb0a2e6614901031397e4d3d72

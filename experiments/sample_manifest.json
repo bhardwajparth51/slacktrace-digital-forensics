@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "experiment_id": "SLACKTRACE-FAT32-001",
+    "filesystem": "FAT32",
+    "sector_size": 512,
+    "sectors_per_cluster": 8,
+    "cluster_size": 4096,
+    "image_format": "raw_dd",
+    "image_size_bytes": 277872640,
+    "image_sha256": "9db8e886eca81f434df0a9d1f29d5b125e00ff35d99bc952fbac8bc92fea33d4",
+    "image_md5": "bd2af95ff78b8f3b22c709400997bb67",
+    "sleuthkit_version": "4.12.1"
+  },
+  "cluster_size": 4096,
+  "markers": [
+    "SLACKTRACE_RESIDUAL_MARKER_002",
+    "FORENSIC_RECOVERY_VALIDATION",
+    "SLACKTRACE_TEST_MARKER_001",
+    "SLACKTRACE_TEST_MARKER_002",
+    "SLACKTRACE_TEST_MARKER_003"
+  ],
+  "files": [
+    {
+      "filename": "MARKER.TXT",
+      "inode": 4,
+      "logical_size": 70,
+      "allocated_size": 4096,
+      "slack_artifact_path": "../evidence/extracted_artifacts/MARKER.TXT.slack"
+    },
+    {
+      "filename": "SMALL.TXT",
+      "inode": 5,
+      "logical_size": 72,
+      "allocated_size": 4096,
+      "slack_artifact_path": "../evidence/extracted_artifacts/SMALL.TXT.slack"
+    },
+    {
+      "filename": "NONMULT.TXT",
+      "inode": 6,
+      "logical_size": 1500,
+      "allocated_size": 4096,
+      "slack_artifact_path": "../evidence/extracted_artifacts/NONMULT.TXT.slack"
+    },
+    {
+      "filename": "EXACT.BIN",
+      "inode": 7,
+      "logical_size": 4096,
+      "allocated_size": 4096,
+      "slack_artifact_path": "../evidence/extracted_artifacts/EXACT.BIN.slack"
+    },
+    {
+      "filename": "BINARY.BIN",
+      "inode": 8,
+      "logical_size": 2500,
+      "allocated_size": 4096,
+      "slack_artifact_path": "../evidence/extracted_artifacts/BINARY.BIN.slack"
+    },
+    {
+      "filename": "RESIDUAL.TXT",
+      "inode": 9,
+      "logical_size": 54,
+      "allocated_size": 4096,
+      "slack_artifact_path": "../evidence/extracted_artifacts/RESIDUAL.TXT.slack"
+    },
+    {
+      "filename": "REUSED.TXT",
+      "inode": 10,
+      "logical_size": 54,
+      "allocated_size": 4096,
+      "slack_artifact_path": "../evidence/extracted_artifacts/REUSED.TXT.slack"
+    }
+  ]
+}

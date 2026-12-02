@@ -1,0 +1,12 @@
+r/r 3:	SLACKTRACE  (Volume Label Entry)
+r/r 4:	MARKER.TXT
+r/r 5:	SMALL.TXT
+r/r 6:	NONMULT.TXT
+r/r 7:	EXACT.BIN
+r/r 8:	BINARY.BIN
+r/r 9:	RESIDUAL.TXT
+r/r 10:	REUSED.TXT
+v/v 8665251:	$MBR
+v/v 8665252:	$FAT1
+v/v 8665253:	$FAT2
+V/V 8665254:	$OrphanFiles

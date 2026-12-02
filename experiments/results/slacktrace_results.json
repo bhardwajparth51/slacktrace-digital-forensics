@@ -1,0 +1,798 @@
+{
+  "calculations": [
+    {
+      "allocated_clusters": 1,
+      "allocated_size": 4096,
+      "allocation_source": "filesystem_metadata",
+      "cluster_size": 4096,
+      "cluster_slack": 4026,
+      "filename": "MARKER.TXT",
+      "logical_size": 70
+    },
+    {
+      "allocated_clusters": 1,
+      "allocated_size": 4096,
+      "allocation_source": "filesystem_metadata",
+      "cluster_size": 4096,
+      "cluster_slack": 4024,
+      "filename": "SMALL.TXT",
+      "logical_size": 72
+    },
+    {
+      "allocated_clusters": 1,
+      "allocated_size": 4096,
+      "allocation_source": "filesystem_metadata",
+      "cluster_size": 4096,
+      "cluster_slack": 2596,
+      "filename": "NONMULT.TXT",
+      "logical_size": 1500
+    },
+    {
+      "allocated_clusters": 1,
+      "allocated_size": 4096,
+      "allocation_source": "filesystem_metadata",
+      "cluster_size": 4096,
+      "cluster_slack": 0,
+      "filename": "EXACT.BIN",
+      "logical_size": 4096
+    },
+    {
+      "allocated_clusters": 1,
+      "allocated_size": 4096,
+      "allocation_source": "filesystem_metadata",
+      "cluster_size": 4096,
+      "cluster_slack": 1596,
+      "filename": "BINARY.BIN",
+      "logical_size": 2500
+    },
+    {
+      "allocated_clusters": 1,
+      "allocated_size": 4096,
+      "allocation_source": "filesystem_metadata",
+      "cluster_size": 4096,
+      "cluster_slack": 4042,
+      "filename": "RESIDUAL.TXT",
+      "logical_size": 54
+    },
+    {
+      "allocated_clusters": 1,
+      "allocated_size": 4096,
+      "allocation_source": "filesystem_metadata",
+      "cluster_size": 4096,
+      "cluster_slack": 4042,
+      "filename": "REUSED.TXT",
+      "logical_size": 54
+    }
+  ],
+  "metadata": {
+    "cluster_size": 4096,
+    "experiment_id": "SLACKTRACE-FAT32-001",
+    "filesystem": "FAT32",
+    "image_format": "raw_dd",
+    "image_md5": "bd2af95ff78b8f3b22c709400997bb67",
+    "image_sha256": "9db8e886eca81f434df0a9d1f29d5b125e00ff35d99bc952fbac8bc92fea33d4",
+    "image_size_bytes": 277872640,
+    "sector_size": 512,
+    "sectors_per_cluster": 8,
+    "sleuthkit_version": "4.12.1"
+  },
+  "summary": {
+    "classifications": {
+      "Marker recovered": 1,
+      "No identifiable residual data": 6
+    },
+    "markers_recovered_total": 124,
+    "total_allocated_bytes": 28672,
+    "total_cluster_slack_bytes": 20326,
+    "total_files": 7,
+    "total_logical_bytes": 8346,
+    "validated_artifacts": 7
+  },
+  "validations": [
+    {
+      "actual_extracted_length": 4026,
+      "artifact_path": "/home/bhardwajparth/.gemini/antigravity/scratch/slacktrace-digital-forensics/evidence/extracted_artifacts/MARKER.TXT.slack",
+      "classification": "No identifiable residual data",
+      "expected_slack_length": 4026,
+      "filename": "MARKER.TXT",
+      "hex_preview": "00000000: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000040: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000050: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000060: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000070: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n... (3898 additional bytes omitted)",
+      "length_matches": true,
+      "markers_found": [],
+      "non_zero_bytes": 0,
+      "sha256": "6a26b583c6b1ee0e61c21963ec6c399a3b38952b11f359036f18a3d7f507839a"
+    },
+    {
+      "actual_extracted_length": 4024,
+      "artifact_path": "/home/bhardwajparth/.gemini/antigravity/scratch/slacktrace-digital-forensics/evidence/extracted_artifacts/SMALL.TXT.slack",
+      "classification": "No identifiable residual data",
+      "expected_slack_length": 4024,
+      "filename": "SMALL.TXT",
+      "hex_preview": "00000000: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000040: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000050: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000060: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000070: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n... (3896 additional bytes omitted)",
+      "length_matches": true,
+      "markers_found": [],
+      "non_zero_bytes": 0,
+      "sha256": "2d0ac3b240b3dfdd5f3e3ca742f28cfe735d97f7729e8844161f655bf6e2b9c0"
+    },
+    {
+      "actual_extracted_length": 2596,
+      "artifact_path": "/home/bhardwajparth/.gemini/antigravity/scratch/slacktrace-digital-forensics/evidence/extracted_artifacts/NONMULT.TXT.slack",
+      "classification": "No identifiable residual data",
+      "expected_slack_length": 2596,
+      "filename": "NONMULT.TXT",
+      "hex_preview": "00000000: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000040: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000050: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000060: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000070: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n... (2468 additional bytes omitted)",
+      "length_matches": true,
+      "markers_found": [],
+      "non_zero_bytes": 0,
+      "sha256": "f9bac2cbaa8337d727d3262cd8978d2efc8ca2a735e88001cd9bb5c8eab6abda"
+    },
+    {
+      "actual_extracted_length": 0,
+      "artifact_path": "/home/bhardwajparth/.gemini/antigravity/scratch/slacktrace-digital-forensics/evidence/extracted_artifacts/EXACT.BIN.slack",
+      "classification": "No identifiable residual data",
+      "expected_slack_length": 0,
+      "filename": "EXACT.BIN",
+      "hex_preview": "",
+      "length_matches": true,
+      "markers_found": [],
+      "non_zero_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "actual_extracted_length": 1596,
+      "artifact_path": "/home/bhardwajparth/.gemini/antigravity/scratch/slacktrace-digital-forensics/evidence/extracted_artifacts/BINARY.BIN.slack",
+      "classification": "No identifiable residual data",
+      "expected_slack_length": 1596,
+      "filename": "BINARY.BIN",
+      "hex_preview": "00000000: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000040: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000050: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000060: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000070: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n... (1468 additional bytes omitted)",
+      "length_matches": true,
+      "markers_found": [],
+      "non_zero_bytes": 0,
+      "sha256": "bfd6d535131a45e8a31340082147c4928edd44f2e05fe127081a1900b3cc0edc"
+    },
+    {
+      "actual_extracted_length": 4042,
+      "artifact_path": "/home/bhardwajparth/.gemini/antigravity/scratch/slacktrace-digital-forensics/evidence/extracted_artifacts/RESIDUAL.TXT.slack",
+      "classification": "No identifiable residual data",
+      "expected_slack_length": 4042,
+      "filename": "RESIDUAL.TXT",
+      "hex_preview": "00000000: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000020: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000040: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000050: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000060: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n00000070: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................\n... (3914 additional bytes omitted)",
+      "length_matches": true,
+      "markers_found": [],
+      "non_zero_bytes": 0,
+      "sha256": "7e12518705489ed2bbe4630419ece302446d39a438d2e90d9af95276f3fcf6de"
+    },
+    {
+      "actual_extracted_length": 4042,
+      "artifact_path": "/home/bhardwajparth/.gemini/antigravity/scratch/slacktrace-digital-forensics/evidence/extracted_artifacts/REUSED.TXT.slack",
+      "classification": "Marker recovered",
+      "expected_slack_length": 4042,
+      "filename": "REUSED.TXT",
+      "hex_preview": "00000000: 41 54 49 4f 4e 5f 53 4c 41 43 4b 54 52 41 43 45  ATION_SLACKTRACE\n00000010: 5f 52 45 53 49 44 55 41 4c 5f 4d 41 52 4b 45 52  _RESIDUAL_MARKER\n00000020: 5f 30 30 32 5f 46 4f 52 45 4e 53 49 43 5f 52 45  _002_FORENSIC_RE\n00000030: 43 4f 56 45 52 59 5f 56 41 4c 49 44 41 54 49 4f  COVERY_VALIDATIO\n00000040: 4e 5f 53 4c 41 43 4b 54 52 41 43 45 5f 52 45 53  N_SLACKTRACE_RES\n00000050: 49 44 55 41 4c 5f 4d 41 52 4b 45 52 5f 30 30 32  IDUAL_MARKER_002\n00000060: 5f 46 4f 52 45 4e 53 49 43 5f 52 45 43 4f 56 45  _FORENSIC_RECOVE\n00000070: 52 59 5f 56 41 4c 49 44 41 54 49 4f 4e 5f 53 4c  RY_VALIDATION_SL\n... (3914 additional bytes omitted)",
+      "length_matches": true,
+      "markers_found": [
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 6
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 37
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 66
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 97
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 126
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 157
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 186
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 217
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 246
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 277
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 306
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 337
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 366
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 397
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 426
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 457
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 486
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 517
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 546
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 577
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 606
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 637
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 666
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 697
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 726
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 757
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 786
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 817
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 846
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 877
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 906
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 937
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 966
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 997
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1026
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1057
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1086
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1117
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1146
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1177
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1206
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1237
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1266
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1297
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1326
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1357
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1386
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1417
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1446
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1477
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1506
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1537
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1566
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1597
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1626
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1657
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1686
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1717
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1746
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1777
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1806
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1837
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1866
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1897
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1926
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 1957
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 1986
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2017
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2046
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2077
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2106
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2137
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2166
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2197
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2226
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2257
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2286
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2317
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2346
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2377
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2406
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2437
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2466
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2497
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2526
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2557
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2586
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2617
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2646
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2677
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2706
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2737
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2766
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2797
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2826
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2857
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2886
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2917
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 2946
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 2977
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3006
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3037
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3066
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3097
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3126
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3157
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3186
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3217
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3246
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3277
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3306
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3337
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3366
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3397
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3426
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3457
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3486
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3517
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3546
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3577
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3606
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3637
+        },
+        {
+          "length": 30,
+          "marker": "SLACKTRACE_RESIDUAL_MARKER_002",
+          "offset": 3666
+        },
+        {
+          "length": 28,
+          "marker": "FORENSIC_RECOVERY_VALIDATION",
+          "offset": 3697
+        }
+      ],
+      "non_zero_bytes": 3746,
+      "sha256": "c84928ab7ad51fc7c9dd511b5d624946c8da4cfb0a2e6614901031397e4d3d72"
+    }
+  ]
+}

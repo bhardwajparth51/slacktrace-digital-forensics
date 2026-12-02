@@ -1,0 +1,84 @@
+{
+  "trials": 5,
+  "image": "/tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd",
+  "tools": {
+    "fsstat": {
+      "command": "fsstat /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd",
+      "trials_ms": [
+        136.88,
+        27.53,
+        28.12,
+        29.73,
+        24.45
+      ],
+      "mean_ms": 49.34,
+      "stdev_ms": 48.97,
+      "output_bytes": 1130
+    },
+    "fls_recursive": {
+      "command": "fls -r /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd",
+      "trials_ms": [
+        93.32,
+        87.61,
+        95.19,
+        105.2,
+        100.75
+      ],
+      "mean_ms": 96.41,
+      "stdev_ms": 6.79,
+      "output_bytes": 250
+    },
+    "istat_inode_10": {
+      "command": "istat /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 10",
+      "trials_ms": [
+        20.99,
+        20.32,
+        18.55,
+        19.34,
+        21.81
+      ],
+      "mean_ms": 20.2,
+      "stdev_ms": 1.29,
+      "output_bytes": 247
+    },
+    "icat_slack_inode_10": {
+      "command": "icat -s /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd 10",
+      "trials_ms": [
+        18.49,
+        19.71,
+        30.3,
+        20.96,
+        28.94
+      ],
+      "mean_ms": 23.68,
+      "stdev_ms": 5.51,
+      "output_bytes": 4096
+    },
+    "blkls_slack_volume": {
+      "command": "blkls -s /tmp/slacktrace_evidence/slacktrace_fat32_working_copy.dd",
+      "trials_ms": [
+        29.77,
+        27.82,
+        29.1,
+        25.4,
+        23.11
+      ],
+      "mean_ms": 27.04,
+      "stdev_ms": 2.76,
+      "output_bytes": 21504
+    },
+    "slacktrace_analyzer": {
+      "command": "python3 -m slacktrace.cli --manifest experiments/sample_manifest.json",
+      "trials_ms": [
+        7.35,
+        10.91,
+        5.45,
+        7.98,
+        6.14
+      ],
+      "mean_ms": 7.57,
+      "stdev_ms": 2.12,
+      "peak_traced_memory_kb": 33.4
+    }
+  }
+}

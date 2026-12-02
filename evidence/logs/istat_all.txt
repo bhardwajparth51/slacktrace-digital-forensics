@@ -1,0 +1,98 @@
+=== istat 4 ===
+Directory Entry: 4
+Allocated
+File Attributes: File, Archive
+Size: 70
+Name: MARKER.TXT
+
+Directory Entry Times:
+Written:	2026-12-02 16:11:26 (UTC)
+Accessed:	2026-12-02 00:00:00 (UTC)
+Created:	2026-12-02 16:11:26 (UTC)
+
+Sectors:
+1120 0 0 0 0 0 0 0 
+=== istat 5 ===
+Directory Entry: 5
+Allocated
+File Attributes: File, Archive
+Size: 72
+Name: SMALL.TXT
+
+Directory Entry Times:
+Written:	2026-12-02 16:11:26 (UTC)
+Accessed:	2026-12-02 00:00:00 (UTC)
+Created:	2026-12-02 16:11:26 (UTC)
+
+Sectors:
+1128 0 0 0 0 0 0 0 
+=== istat 6 ===
+Directory Entry: 6
+Allocated
+File Attributes: File, Archive
+Size: 1500
+Name: NONMULT.TXT
+
+Directory Entry Times:
+Written:	2026-12-02 16:11:26 (UTC)
+Accessed:	2026-12-02 00:00:00 (UTC)
+Created:	2026-12-02 16:11:26 (UTC)
+
+Sectors:
+1136 1137 1138 0 0 0 0 0 
+=== istat 7 ===
+Directory Entry: 7
+Allocated
+File Attributes: File, Archive
+Size: 4096
+Name: EXACT.BIN
+
+Directory Entry Times:
+Written:	2026-12-02 16:11:26 (UTC)
+Accessed:	2026-12-02 00:00:00 (UTC)
+Created:	2026-12-02 16:11:26 (UTC)
+
+Sectors:
+1144 1145 1146 1147 1148 1149 1150 1151 
+=== istat 8 ===
+Directory Entry: 8
+Allocated
+File Attributes: File, Archive
+Size: 2500
+Name: BINARY.BIN
+
+Directory Entry Times:
+Written:	2026-12-02 16:11:26 (UTC)
+Accessed:	2026-12-02 00:00:00 (UTC)
+Created:	2026-12-02 16:11:26 (UTC)
+
+Sectors:
+1152 1153 1154 1155 1156 0 0 0 
+=== istat 9 ===
+Directory Entry: 9
+Allocated
+File Attributes: File, Archive
+Size: 54
+Name: RESIDUAL.TXT
+
+Directory Entry Times:
+Written:	2026-12-02 16:11:26 (UTC)
+Accessed:	2026-12-02 00:00:00 (UTC)
+Created:	2026-12-02 16:11:26 (UTC)
+
+Sectors:
+1168 0 0 0 0 0 0 0 
+=== istat 10 ===
+Directory Entry: 10
+Allocated
+File Attributes: File, Archive
+Size: 54
+Name: REUSED.TXT
+
+Directory Entry Times:
+Written:	2026-12-02 16:11:32 (UTC)
+Accessed:	2026-12-02 00:00:00 (UTC)
+Created:	2026-12-02 16:11:32 (UTC)
+
+Sectors:
+1112 0 0 0 0 0 0 0 

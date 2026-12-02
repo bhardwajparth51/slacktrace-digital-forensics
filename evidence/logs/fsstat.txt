@@ -1,0 +1,48 @@
+FILE SYSTEM INFORMATION
+--------------------------------------------
+File System Type: FAT32
+
+OEM Name: mkfs.fat
+Volume ID: 0x1234abcd
+Volume Label (Boot Sector): SLACKTRACE 
+Volume Label (Root Directory): SLACKTRACE 
+File System Type Label: FAT32   
+Next Free Sector (FS Info): 1112
+Free Sector Count (FS Info): 541512
+
+Sectors before file system: 0
+
+File System Layout (in sectors)
+Total Range: 0 - 542681
+* Reserved: 0 - 31
+** Boot Sector: 0
+** FS Info Sector: 1
+** Backup Boot Sector: 6
+* FAT 0: 32 - 567
+* FAT 1: 568 - 1103
+* Data Area: 1104 - 542681
+** Cluster Area: 1104 - 542679
+*** Root Directory: 1104 - 1111
+** Non-clustered: 542680 - 542681
+
+METADATA INFORMATION
+--------------------------------------------
+Range: 2 - 8665254
+Root Directory: 2
+
+CONTENT INFORMATION
+--------------------------------------------
+Sector Size: 512
+Cluster Size: 4096
+Total Cluster Range: 2 - 67698
+
+FAT CONTENTS (in sectors)
+--------------------------------------------
+1104-1111 (8) -> EOF
+1112-1119 (8) -> EOF
+1120-1127 (8) -> EOF
+1128-1135 (8) -> EOF
+1136-1143 (8) -> EOF
+1144-1151 (8) -> EOF
+1152-1159 (8) -> EOF
+1168-1175 (8) -> EOF

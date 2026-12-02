@@ -1,0 +1,23 @@
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large disk images and raw evidence binaries (never commit raw images)
+*.dd
+*.raw
+*.img
+*.E01
+*.e01
+*.ex01
+*.ad1
+*.vmdk
+*.vhd
+*.vhdx
+*.with_slack
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
